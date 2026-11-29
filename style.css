@@ -1,5 +1,6 @@
 :root{--bg:#1a0f0a;--bg2:#241610;--cream:#f4e9d8;--cream2:#ead9bd;--caramel:#c8793a;--gold:#e8b06a;--ink:#2b160a;--mute:#b9a48b;--disp:'Aref Ruqaa','Cairo',serif;--f:'Cairo',system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--f);line-height:1.7;overflow-x:hidden;-webkit-text-size-adjust:100%}
 a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
